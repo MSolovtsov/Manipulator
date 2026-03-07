@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Info Type="Shutdown" Visible="0" Icon="" File="scripts/Deinitialization/clear_trash.m" Name="clear_trash">
+    <Extension Value="2979cca5-64db-4c85-a01d-016a502431bd" Name="ShutdownPrev"/>
+</Info>

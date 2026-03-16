@@ -1,0 +1,3 @@
+
+*.slx.autosave # Simulink script autosave file
+*.slx.r2022b # Older vertion

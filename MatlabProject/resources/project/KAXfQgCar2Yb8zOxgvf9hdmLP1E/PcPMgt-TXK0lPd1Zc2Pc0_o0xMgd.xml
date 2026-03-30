@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<Info Type="StartUp" Visible="0" Icon="" File="models/main.slx" Name="main">
+<Info Type="StartUp" Visible="0" Icon="" File="data/Constants.m" Name="Constants">
     <Extension Value="c9375222-5ab8-4360-af98-54207033dc16" Name="StartUpPrev"/>
 </Info>

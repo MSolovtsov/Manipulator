@@ -11,7 +11,7 @@ MatlabProject.DC_Motor.b_mot = 0.001;
 
 %% Reductor
 
-MatlabProject.Reductor.i_red = 19072;
+MatlabProject.Reductor.i_red = 596; %19072;
 MatlabProject.Reductor.b_red = 0.001;
 MatlabProject.Reductor.J_red = 0.1;
 
